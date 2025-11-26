@@ -1,0 +1,6 @@
+uart_communication.c:30:6:uart_communication_init	4	static
+uart_communication.c:37:17:read_adc_value	8	static
+uart_communication.c:42:13:send_adc_packet	24	static
+uart_communication.c:51:13:handle_INIT_state	8	static
+uart_communication.c:76:13:handle_wait_ok_state	8	static
+uart_communication.c:114:6:uart_communication_fsm	8	static
